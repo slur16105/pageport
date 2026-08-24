@@ -64,7 +64,7 @@
     "@types/react-dom": "latest",
     "@vitest/coverage-v8": "latest",
     "eslint": "9.39.4",
-    "eslint-config-next": "^16.0.0",
+    "eslint-config-next": "^16.3.2",
     "eslint-config-prettier": "latest",
     "eslint-plugin-jsx-a11y": "latest",
     "jsdom": "latest",
